@@ -1351,8 +1351,34 @@ body.menu-abierto .menu-overlay-pie { opacity: 1; }
 
   .credencial2 { right: 50%; transform: translateX(50%); max-width: 88%; }
 
-  .contacto2-acciones .btn { width: 100%; }
-  .contacto2-panel { padding: 32px 22px; border-radius: 26px; }
+  .contacto2-panel { padding: 32px 22px; border-radius: 26px; overflow: hidden; }
+  .contacto2-panel > * { min-width: 0; }
+  .canales { width: 100%; }
+  .canal {
+    min-width: 0;
+  }
+  .canal-texto { min-width: 0; }
+  .canal-valor { overflow-wrap: break-word; }
+  .canal-flecha { display: none; }
+  .contacto2-acciones { width: 100%; }
+  .contacto2-acciones .btn {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding-inline: 18px;
+    white-space: normal;
+    text-align: center;
+  }
+  .mapa2 {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .mapa2-contenido { padding-inline: 18px; }
+  .mapa2-nota {
+    padding-inline: 18px;
+    overflow-wrap: anywhere;
+  }
 
   .lightbox-prev, .lightbox-next { display: none; }
 
